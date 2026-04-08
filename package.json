@@ -1,0 +1,29 @@
+{
+    "name": "interactive-wall-calendar",
+    "version": "1.0.0",
+    "description": "An interactive wall calendar component with date range selection and notes",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    },
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "next": "^14.0.0",
+        "lucide-react": "^0.263.1"
+    },
+    "devDependencies": {
+        "typescript": "^5.2.2",
+        "@types/node": "^20.4.5",
+        "@types/react": "^18.2.17",
+        "@types/react-dom": "^18.2.7",
+        "autoprefixer": "^10.4.14",
+        "postcss": "^8.4.27",
+        "tailwindcss": "^3.3.3",
+        "eslint": "^8.46.0",
+        "eslint-config-next": "^14.0.0"
+    }
+}

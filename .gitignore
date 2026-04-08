@@ -1,0 +1,11 @@
+.next
+node_modules
+*.log
+.env.local
+.env.*.local
+*.swp
+*.swo
+*~
+.DS_Store
+dist
+build
