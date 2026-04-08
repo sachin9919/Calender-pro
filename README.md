@@ -80,7 +80,3 @@ src/
     ├── dateHelpers.ts       # Date utilities
     └── storage.ts           # localStorage helpers
 ```
-
-## License
-
-MIT
